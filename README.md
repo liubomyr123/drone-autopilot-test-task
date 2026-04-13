@@ -17,3 +17,12 @@ pip install dronekit
 
 Точка А = Точка Старту : [ 50.450739, 30.461242 ]
 Точка Б = [ 50.443326, 30.448078 ] Висота : 200 м
+
+
+
+Запуск скрипта:
+cd /c/LIUBOMYR/MissionPlanner/py_scripts/
+py -3.11 script_001.py
+
+Запуск SITL
+py -3.11 -m dronekit_sitl copter --home=50.450739,30.461242,0,0
